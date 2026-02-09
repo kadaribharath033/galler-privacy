@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="Theme.PrivacyGallary" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/deep_blue</item>
+        <item name="colorPrimaryVariant">@color/midnight_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/gold_accent</item>
+        <item name="colorSecondaryVariant">@color/gold_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/deep_blue</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Cyberpunk Theme -->
+    <style name="Theme.PrivacyGallery.Cyberpunk" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cyber_neon_blue</item>
+        <item name="colorPrimaryVariant">@color/cyber_dark_gray</item>
+        <item name="colorOnPrimary">@color/cyber_black</item>
+        <item name="colorSecondary">@color/cyber_neon_pink</item>
+        <item name="colorSecondaryVariant">@color/cyber_neon_pink</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/cyber_black</item>
+        <item name="android:windowBackground">@color/cyber_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Minimalist Theme -->
+    <style name="Theme.PrivacyGallery.Minimalist" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/minimal_black</item>
+        <item name="colorPrimaryVariant">@color/minimal_gray</item>
+        <item name="colorOnPrimary">@color/minimal_white</item>
+        <item name="colorSecondary">@color/minimal_accent</item>
+        <item name="colorSecondaryVariant">@color/minimal_accent</item>
+        <item name="colorOnSecondary">@color/minimal_white</item>
+        <item name="android:statusBarColor">@color/minimal_white</item>
+        <item name="android:windowBackground">@color/minimal_white</item>
+         <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Dark OLED Theme -->
+    <style name="Theme.PrivacyGallery.DarkOLED" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/oled_white</item>
+        <item name="colorPrimaryVariant">@color/oled_dark_gray</item>
+        <item name="colorOnPrimary">@color/oled_black</item>
+        <item name="colorSecondary">@color/oled_accent</item>
+        <item name="colorSecondaryVariant">@color/oled_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/oled_black</item>
+        <item name="android:windowBackground">@color/oled_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Neumorphism Theme -->
+    <style name="Theme.PrivacyGallery.Neumorphism" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/neu_accent</item>
+        <item name="colorPrimaryVariant">@color/neu_shadow_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/neu_accent</item>
+        <item name="colorSecondaryVariant">@color/neu_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/neu_background</item>
+        <item name="android:windowBackground">@color/neu_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="CalendarDayHeader">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/dark_gray</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
